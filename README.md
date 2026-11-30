@@ -2,7 +2,7 @@
 
 An end-to-end analytics project on an online pharmacy and diagnostics platform. I answered **8 business questions** with **T-SQL (SQL Server)** and turned the findings into a **4-page Power BI dashboard** that tells one story: how the business performed, where deliveries break, what happened during flu season, and where operations and savings stand.
 
-> > The business questions and dataset come from the *Tata 1mg SQL Project* brief by [Ayushi Jain](https://github.com/Ayushi0214). I wrote and validated the solutions in SQL Server (T-SQL) and designed the Power BI dashboard.
+> The business questions and dataset come from the *Tata 1mg SQL Project* brief by [Ayushi Jain](https://github.com/Ayushi0214). I wrote and validated the solutions in SQL Server (T-SQL) and designed the Power BI dashboard.
 
 ---
 
