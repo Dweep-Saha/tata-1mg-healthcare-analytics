@@ -2,7 +2,7 @@
 
 An end-to-end analytics project on an online pharmacy and diagnostics platform. I answered **8 business questions** with **T-SQL (SQL Server)** and turned the findings into a **4-page Power BI dashboard** that tells one story: how the business performed, where deliveries break, what happened during flu season, and where operations and savings stand.
 
-> The business questions and dataset come from the *Tata 1mg SQL Project: A Year in the Analytics Team* brief by @analyticswithayushi. I wrote and validated the solutions in SQL Server (T-SQL) and designed the Power BI dashboard.
+> The business questions and dataset come from the *Tata 1mg SQL Project: A Year in the Analytics Team* brief by [@analyticswithayushi](https://github.com/Ayushi0214). I wrote and validated the solutions in SQL Server (T-SQL) and designed the Power BI dashboard.
 
 ---
 
@@ -52,6 +52,17 @@ A PDF export of the report is in [`powerbi/`](powerbi/Tata_1mg_Analytics_Dashboa
 **4. Operations & Savings** (Q7, Q8): top phlebotomists by city and generics savings by category.
 ![Operations and Savings](images/04_operations_savings.png)
 
+## Business recommendations
+
+The numbers above point to a few concrete actions:
+
+1. **Fix Pune's last-mile first (Q3).** Pune breaks the 60-minute express promise 28.22% of the time, about 3.5x the next worst city. It has roughly 8% of express orders but about 26% of all breaches. Without Pune the national breach rate falls to 7.5%, so this is a local operations fix, not a national one.
+2. **Pre-stock fever and cold products in the North before flu season (Q4, Q6).** North sales grew 98.5% YoY. Delhi and Gurugram account for 77 of the 88 out-of-stock orders, mostly Hydrolyte ORS, Koflin DX Syrup and Feverol 650. Stock these three before September.
+3. **Use the city-to-city pattern as an early warning (Q5).** Fever-panel bookings rose in Delhi first, then Jaipur, then Lucknow, about one week apart. Move phlebotomists and test kits to the next city before the wave arrives.
+4. **Invest where the volume is (Q2).** Delhi, Bengaluru and Mumbai bring about 45% of all orders. Prioritise warehouse capacity and marketing there.
+5. **Investigate the 7.9% of orders that never become revenue (Q1).** In October 2026, 95 orders were cancelled and 47 were returned. Finding the main cancellation reasons is the quickest way to recover revenue.
+6. **Lead the generics campaign with Diabetes (Q8).** Diabetes patients save the most (₹2.75 lakh, about 35% of total savings), so the "Save with generics" campaign should start there.
+
 ## A few DAX measures
 
 ```DAX
@@ -95,7 +106,7 @@ tata-1mg-healthcare-analytics/
 
 ## Credits
 
-Business questions and dataset: *Tata 1mg SQL Project: A Year in the Analytics Team* by @analyticswithayushi.
+Business questions and dataset: *Tata 1mg SQL Project: A Year in the Analytics Team* by [@analyticswithayushi](https://github.com/Ayushi0214).
 
 ## Author
 
