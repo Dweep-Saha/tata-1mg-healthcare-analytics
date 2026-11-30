@@ -83,13 +83,13 @@ tata-1mg-healthcare-analytics/
 │   ├── Questions_List.txt
 │   └── queries/     q01 ... q08 (T-SQL)
 ├── powerbi/         dashboard PDF export
-└── datasets/        helper scripts (source data is not included)
+└── scripts/         helper scripts (source data is not included)
 ```
 
 ## How to reproduce
 
 1. Obtain the dataset from the original project brief (source data is not redistributed in this repository).
-2. Create a database in SQL Server and load the nine tables (the scripts in `datasets/` or the SSMS Import Wizard).
+2. Create a database in SQL Server and load the nine tables (the scripts in `scripts/` or the SSMS Import Wizard).
 3. Run the queries in `sql/queries/` in order.
 4. Rebuild the report in Power BI Desktop using the data model above. The Power BI file is not included because it embeds the source data.
 
