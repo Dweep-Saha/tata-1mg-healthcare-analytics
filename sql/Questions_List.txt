@@ -1,0 +1,26 @@
+QUESTIONS :-
+------------
+
+1. Last Month at a Glance:
+   For October 2026, find total orders, delivered orders, revenue and average order value (AOV). Revenue and AOV count only orders with status 'Delivered'.
+
+2. Where Our Orders Come From:
+   List the top 10 cities by number of orders, with each city's % share of all orders.
+
+3. The 60-Minute Promise:
+   For each express city, find the % of express orders delivered after 60 minutes.
+
+4. National Spike or Regional?:
+   Compare Fever & Cold sales in Sep-Oct 2026 with Sep-Oct 2025, by region, with YoY growth %. Count only fulfilled items on delivered orders.
+
+5. Tracking the Dengue Wave:
+   Count fever-panel test bookings per city per week since Aug 2026, and flag weeks that jumped more than 50% over the previous week (ignore weeks with fewer than 15 bookings).
+
+6. What Ran Out, and Where:
+   For Sep-Oct 2026, list Fever & Cold products marked Out of Stock, with orders affected and units lost, by city. Show only combinations with 5 or more affected orders.
+
+7. Top Phlebotomists by City:
+   Rank phlebotomists within each city by completed collections (collection_status = 'Collected') and return ranks 1 to 3, including ties.
+
+8. Savings from Generics:
+   By category, find items switched to a cheaper generic, the % switched, and total customer savings.

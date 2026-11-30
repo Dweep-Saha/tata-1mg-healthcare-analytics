@@ -1,0 +1,14 @@
+# Source data is not redistributed
+datasets/raw/
+datasets/tables/
+*.xlsx
+*.csv
+
+# Power BI file embeds the imported data
+*.pbix
+
+# Editor and Python files
+.vscode/
+__pycache__/
+*.pyc
+~$*
